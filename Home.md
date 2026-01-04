@@ -14,7 +14,7 @@
 - Maven Central is convenient, but yet another SPOF.
 - RSS was Good. Really good. Facebook, Tiktok, the new Twitter - brainrot. Prefer humans over algorithms.
 - Digital sovereignty is not an "extra feature", it is the "basic requirement".
-- Have a backup (plan). Like the cash for the times when beep-beep payments don't work.
+- Have a backup (plan). Like the cash for the times when _beep-beep_ payments don't work.
 - Keep it simple, keep it auditable. Automate verifiable paranoia (checksums, signatures, sources).
 - Cables get cut, satellites get tantrum-disconnected, design accordingly (offline).
 - If they can revoke it remotely, you were only renting.
