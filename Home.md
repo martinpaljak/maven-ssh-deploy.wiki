@@ -6,6 +6,7 @@
 - Have reproducible builds - Git commit X produces a binary with hash Y. Always.
 - Sign all (most) of your Git commits. _Always_ sign the release tags.
 - SSHSIG is superior to PGP - simple, fast, understandable.
+- Kerckhoff was right. Public keys in git (verifiable), not SaaS configs.
 - Keep your (SSH) keys in hardware. Use a FIDO device like Yubikey or TPM or Secure Enclave.
 - Do not depend on (US) cloud providers (too much). Cloud is someone else's computer.
 - Github is nice, but what happens if you get locked out?
