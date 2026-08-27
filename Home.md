@@ -18,3 +18,8 @@
 - Keep it simple, keep it auditable. Automate verifiable paranoia (checksums, signatures, sources).
 - Cables get cut, satellites get tantrum-disconnected, design accordingly (offline).
 - If they can revoke it remotely, you were only renting.
+
+---
+
+Upgrading from v1, which deployed with rsync, to v2, which publishes with
+[m2ssh](https://github.com/martinpaljak/m2ssh): **[Upgrade](Upgrade)**.
